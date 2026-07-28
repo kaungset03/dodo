@@ -12,7 +12,7 @@ const App = () => {
       filters: [
         {
           name: "Select your file",
-          extensions: ["pdf", "docx", "txt"],
+          extensions: ["epub", "pdf", "docx", "txt"],
         },
       ],
     });
